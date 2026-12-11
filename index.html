@@ -450,7 +450,7 @@
     <script>
         var WHATSAPP_NUMBER = "50495248442";
 
-        // Catálogo Refurbished Certificado (presentación limpia sin imágenes externas)
+        // Catálogo Refurbished Certificado
         var PRODUCTS = [
             {
                 id: "ip15pro-blue",
@@ -458,7 +458,7 @@
                 category: "Refurbished Certificado",
                 conditionBadge: "Refurbished Certificado • 100% Batería",
                 price: 14000,
-                image: "",
+                image: "IMG_0009.jpeg",
                 report3u: "",
                 faceId: false,
                 faceIdText: "No Face ID",
@@ -804,6 +804,7 @@
             if (emptyState) emptyState.classList.add("hidden");
 
             grid.innerHTML = filtered.map(function(product) {
+                var hasPhotoFile = Boolean(product.image && product.image.trim() !== "");
                 var hasReportFile = Boolean(product.report3u && product.report3u.trim() !== "");
 
                 var directWhatsappText = encodeURIComponent(
@@ -818,7 +819,9 @@
                     "• " + BANK_ACCOUNTS.occidente.bankName + ": " + BANK_ACCOUNTS.occidente.account + " (" + BANK_ACCOUNTS.occidente.holder + ")"
                 );
 
-                var photoAreaHTML = buildProductVisualHTML(product);
+                var photoAreaHTML = hasPhotoFile
+                    ? '<img src="' + escapeHtml(product.image) + '" alt="' + escapeHtml(product.title) + '" class="w-full h-full object-cover object-center">'
+                    : buildProductVisualHTML(product);
 
                 var extraBadgeHTML = product.extraBadge
                     ? '<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-[11px] font-extrabold shadow-2xs">' +
