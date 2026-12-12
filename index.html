@@ -66,7 +66,7 @@
     </div>
 
     <!-- ==================== ENCABEZADO BLANCO CON LOGOTIPO iP Phone ==================== -->
-    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-neutral-200/90 shadow-2xs">
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-neutral-200/90 shadow-sm">
         <div class="max-w-6xl mx-auto px-4 pt-3.5 pb-3.5">
             <div class="relative flex items-center justify-between gap-2 mb-3">
                 <a href="#metodos-pago" class="hidden md:inline-flex items-center gap-1.5 text-xs font-semibold text-[#1d1d1f] hover:text-[#0071e3] bg-[#f5f5f7] px-3.5 py-1.5 rounded-full border border-neutral-200 transition-colors shrink-0">
@@ -77,15 +77,15 @@
                 <!-- Logotipo SVG: "iP Phone" + "POWERED BY INVERSIONES PÉREZ" -->
                 <a href="#" class="flex-1 flex flex-col items-center justify-center select-none px-1 min-w-0" aria-label="iP Phone Powered by Inversiones Pérez">
                     <svg viewBox="0 0 640 165" class="w-full max-w-[310px] h-auto mx-auto block" xmlns="http://www.w3.org/2000/svg" role="img">
-                        <!-- Manzana exacta sobre la "i" -->
+                        <!-- Manzana sobre la "i" -->
                         <g transform="translate(55, 21) scale(0.064)" fill="#000000">
                             <path d="M88 -102 C106 -123 118 -153 114 -184 C88 -183 56 -166 38 -144 C21 -125 6 -94 10 -63 C39 -61 70 -78 88 -102 Z"/>
                             <path d="M144 -34 C109 -36 78 -14 61 -14 C44 -14 18 -33 -10 -33 C-48 -31 -82 -10 -101 23 C-141 91 -112 193 -74 249 C-55 276 -33 307 -4 306 C24 305 34 288 69 288 C103 288 112 306 142 305 C172 304 192 277 211 250 C233 218 241 187 242 185 C241 184 181 162 180 92 C179 35 228 6 230 5 C202 -35 160 -33 144 -34 Z"/>
                         </g>
-                        <!-- "iP" idéntico -->
+                        <!-- "iP" -->
                         <rect x="46" y="51" width="18" height="64" fill="#1d1d1f"/>
                         <path d="M78 51 H116 C135 51 148 62 148 78.5 C148 95 135 106 116 106 H96 V127 H78 V51 Z M96 65 V92 H114 C124 92 130 86.5 130 78.5 C130 70.5 124 65 114 65 H96 Z" fill="#1d1d1f"/>
-                        <!-- "Phone" con el mismo grosor geométrico, altura y línea base -->
+                        <!-- "Phone" -->
                         <!-- P -->
                         <path d="M196 51 H234 C253 51 266 62 266 78.5 C266 95 253 106 234 106 H214 V115 H196 V51 Z M214 65 V92 H232 C242 92 248 86.5 248 78.5 C248 70.5 242 65 232 65 H214 Z" fill="#1d1d1f"/>
                         <!-- h -->
@@ -147,7 +147,7 @@
 
         <!-- Filtros por Disponibilidad / Biometría -->
         <div class="flex flex-wrap items-center justify-center gap-2 mb-8" id="filterPills">
-            <button type="button" data-filter="Todos" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-[#1d1d1f] text-white shadow-2xs transition-all">
+            <button type="button" data-filter="Todos" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-[#1d1d1f] text-white shadow-sm transition-all">
                 Todos (5)
             </button>
             <button type="button" data-filter="ConFaceID" class="filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-neutral-200 text-[#1d1d1f] hover:bg-neutral-100 transition-all">
@@ -171,6 +171,26 @@
             </a>
         </div>
     </main>
+
+    <!-- ==================== SECCIÓN DEDICADA: EQUIPOS VENDIDOS ==================== -->
+    <section id="equipos-vendidos" class="max-w-6xl mx-auto px-4 pb-16">
+        <div class="border-t border-neutral-200/90 pt-12">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-extrabold uppercase tracking-wider mb-2.5">
+                    ✓ Historial de Entregas • Clientes Satisfechos
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1d1d1f] tracking-tight">
+                    Equipos Vendidos
+                </h2>
+                <p class="text-xs sm:text-sm text-neutral-500 mt-1.5">
+                    Unidades entregadas con éxito en Cucuyagua, San Marcos Ocotepeque, Santa Rosa de Copán y toda Honduras
+                </p>
+            </div>
+
+            <!-- Cuadrícula de Equipos Vendidos -->
+            <div id="soldProductsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </div>
+    </section>
 
     <!-- ==================== SECCIÓN OFICIAL: MÉTODOS DE PAGO POR TRANSFERENCIA ==================== -->
     <section id="metodos-pago" class="bg-white border-t border-neutral-200 py-14 sm:py-16">
@@ -205,7 +225,7 @@
                 </div>
                 <a href="https://wa.me/50495248442?text=Hola%20iP%20Phone%20(Powered%20by%20Inversiones%20P%C3%A9rez)%2C%20me%20comunico%20para%20confirmar%20disponibilidad%20%2F%20enviar%20mi%20comprobante%20de%20transferencia." 
                    target="_blank" rel="noopener noreferrer"
-                   class="w-full sm:w-auto shrink-0 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs sm:text-sm font-extrabold shadow-2xs transition-colors">
+                   class="w-full sm:w-auto shrink-0 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs sm:text-sm font-extrabold shadow-sm transition-colors">
                     <span>Enviar Comprobante / Consultar</span>
                 </a>
             </div>
@@ -229,7 +249,7 @@
 
             <div class="grid lg:grid-cols-12 gap-8 items-center">
                 <div class="lg:col-span-5 space-y-4">
-                    <div class="p-4 rounded-2xl bg-white border border-neutral-200/80 flex gap-3.5 shadow-2xs">
+                    <div class="p-4 rounded-2xl bg-white border border-neutral-200/80 flex gap-3.5 shadow-sm">
                         <div class="w-9 h-9 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-700 font-black text-sm shrink-0">
                             ✓
                         </div>
@@ -241,7 +261,7 @@
                         </div>
                     </div>
 
-                    <div class="p-4 rounded-2xl bg-white border border-neutral-200/80 flex gap-3.5 shadow-2xs">
+                    <div class="p-4 rounded-2xl bg-white border border-neutral-200/80 flex gap-3.5 shadow-sm">
                         <div class="w-9 h-9 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-700 font-black text-sm shrink-0">
                             ✓
                         </div>
@@ -253,7 +273,7 @@
                         </div>
                     </div>
 
-                    <div class="p-4 rounded-2xl bg-white border border-neutral-200/80 flex gap-3.5 shadow-2xs">
+                    <div class="p-4 rounded-2xl bg-white border border-neutral-200/80 flex gap-3.5 shadow-sm">
                         <div class="w-9 h-9 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-[#0071e3] font-black text-sm shrink-0">
                             ✓
                         </div>
@@ -333,7 +353,7 @@
             </p>
             <div class="flex flex-wrap items-center justify-center gap-3 mb-6">
                 <a href="https://wa.me/50495248442?text=Hola%20iP%20Phone%20(Powered%20by%20Inversiones%20P%C3%A9rez)%2C%20me%20gustar%C3%ADa%20hacer%20una%20consulta." target="_blank" rel="noopener noreferrer"
-                   class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs font-semibold shadow-2xs transition-colors">
+                   class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs font-semibold shadow-sm transition-colors">
                     <span>WhatsApp 9524-8442</span>
                 </a>
                 <a href="https://instagram.com/inversiones_perez01" target="_blank" rel="noopener noreferrer"
@@ -406,7 +426,7 @@
             </div>
 
             <button id="checkoutWhatsappBtn" type="button"
-                    class="w-full py-3.5 px-4 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-2xs transition-colors">
+                    class="w-full py-3.5 px-4 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-sm transition-colors">
                 <span>Completar Pedido y Abrir WhatsApp (9524-8442)</span>
             </button>
         </div>
@@ -432,7 +452,7 @@
 
             <div class="px-5 py-3.5 bg-white border-t border-neutral-200 flex items-center justify-end gap-3">
                 <a id="viewerWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer"
-                   class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs sm:text-sm font-bold shadow-2xs transition-colors">
+                   class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs sm:text-sm font-bold shadow-sm transition-colors">
                     <span>Consultar este equipo (9524-8442)</span>
                 </a>
             </div>
@@ -460,10 +480,7 @@
         var WHATSAPP_NUMBER = "50495248442";
 
         // =========================================================================
-        // CATÁLOGO REFURBISHED CERTIFICADO (LISTO PARA ACTUALIZAR FOTOS EN GITHUB)
-        // Instrucciones: Cuando subas una foto a tu repositorio de GitHub (por ej.
-        // "iphone-15-pro.jpg" o "images/iphone-15-pro.jpg"), escribe ese nombre
-        // dentro de image: "" o report3u: "" y se mostrará automáticamente.
+        // CATÁLOGO REFURBISHED CERTIFICADO (FOTOS CONFIGURADAS PARA GITHUB)
         // =========================================================================
         var PRODUCTS = [
             {
@@ -472,8 +489,8 @@
                 category: "Refurbished Certificado",
                 conditionBadge: "Refurbished Certificado • 100% Batería",
                 price: 14000,
-                image: "IMG_0009.jpeg", // Ejemplo en GitHub: "iphone-15-pro-blue.jpg"
-                report3u: "", // Ejemplo en GitHub: "3utools-15-pro.jpg"
+                image: "IMG_0009.jpeg",
+                report3u: "",
                 faceId: false,
                 faceIdText: "No Face ID",
                 networkBadge: "✓ Desbloqueado, libre de redes",
@@ -491,8 +508,8 @@
                 category: "Refurbished Certificado",
                 conditionBadge: "Refurbished Certificado • 95% Batería",
                 price: 7000,
-                image: "IMG_0017.jpeg", // Ejemplo en GitHub: "iphone-12-pro-gold.jpg"
-                report3u: "", // Ejemplo en GitHub: "3utools-12-pro.jpg"
+                image: "IMG_0017.jpeg",
+                report3u: "",
                 faceId: true,
                 faceIdText: "✓ Sí Face ID",
                 networkBadge: "✓ Desbloqueado, libre de redes",
@@ -511,8 +528,8 @@
                 category: "Refurbished Certificado",
                 conditionBadge: "Refurbished Certificado • En Caja Original",
                 price: 12900,
-                image: "", // Ejemplo en GitHub: "iphone-14-pro-black.jpg"
-                report3u: "", // Ejemplo en GitHub: "3utools-14-pro-black.jpg"
+                image: "",
+                report3u: "",
                 faceId: true,
                 faceIdText: "✓ Sí Face ID",
                 networkBadge: "✓ Desbloqueado, libre de redes",
@@ -530,8 +547,8 @@
                 category: "Refurbished Certificado",
                 conditionBadge: "Refurbished Certificado • 100% Batería",
                 price: 12900,
-                image: "", // Ejemplo en GitHub: "iphone-14-pro-purple.jpg"
-                report3u: "", // Ejemplo en GitHub: "3utools-14-pro-purple.jpg"
+                image: "",
+                report3u: "",
                 faceId: true,
                 faceIdText: "✓ Sí Face ID",
                 networkBadge: "✓ Desbloqueado, libre de redes",
@@ -549,8 +566,8 @@
                 category: "Refurbished Certificado",
                 conditionBadge: "Refurbished Certificado • 100% Batería",
                 price: 9700,
-                image: "", // Ejemplo en GitHub: "iphone-13-pro-graphite.jpg"
-                report3u: "", // Ejemplo en GitHub: "3utools-13-pro-graphite.jpg"
+                image: "",
+                report3u: "",
                 faceId: false,
                 faceIdText: "No Face ID",
                 networkBadge: "✓ Desbloqueado, libre de redes",
@@ -561,6 +578,90 @@
                 gradientClass: "from-zinc-600 via-neutral-700 to-zinc-900",
                 stickerLabel: "iP Phone",
                 description: "iPhone 13 Pro Graphite 128GB (MLTP3LL/A) Refurbished Certificado Factory Unlocked con 100% salud de batería. Nota: No Face ID, resto de funciones al 100%."
+            }
+        ];
+
+        // =========================================================================
+        // EQUIPOS VENDIDOS (HISTORIAL DE VENTAS - LISTO PARA AGREGAR FOTOS LUEGO)
+        // =========================================================================
+        var SOLD_PRODUCTS = [
+            {
+                id: "sold-ip12pro-graphite",
+                title: "IPHONE 12 PRO ✅ 128GB ✅ 94% 🔋 LIBERADO",
+                modelLabel: "iPhone 12 Pro",
+                colorName: "Grafito",
+                capacity: "128GB",
+                battery: "94%",
+                cameras: 3,
+                gradientClass: "from-zinc-700 via-neutral-800 to-zinc-950",
+                isLightBody: false,
+                stickerLabel: "INVERSIONES PEREZ",
+                image: ""
+            },
+            {
+                id: "sold-ip11pro-green-64",
+                title: "IPHONE 11 PRO ✅ 64GB ✅ 100% 🔋 LIBERADO",
+                modelLabel: "iPhone 11 Pro",
+                colorName: "Verde Medianoche",
+                capacity: "64GB",
+                battery: "100%",
+                cameras: 3,
+                gradientClass: "from-emerald-950 via-teal-950 to-neutral-900",
+                isLightBody: false,
+                stickerLabel: "INVERSIONES PEREZ",
+                image: ""
+            },
+            {
+                id: "sold-ip12-black-80",
+                title: "IPHONE 12 ✅ 64GB ✅ 80% 🔋 LIBERADO",
+                modelLabel: "iPhone 12",
+                colorName: "Negro",
+                capacity: "64GB",
+                battery: "80%",
+                cameras: 2,
+                gradientClass: "from-neutral-800 via-zinc-900 to-black",
+                isLightBody: false,
+                stickerLabel: "INVERSIONES PEREZ",
+                image: ""
+            },
+            {
+                id: "sold-ip11pro-green-256",
+                title: "IPHONE 11 PRO ✅ 256GB ✅ 100% 🔋 LIBERADO",
+                modelLabel: "iPhone 11 Pro",
+                colorName: "Verde Medianoche",
+                capacity: "256GB",
+                battery: "100%",
+                cameras: 3,
+                gradientClass: "from-emerald-900 via-slate-800 to-zinc-950",
+                isLightBody: false,
+                stickerLabel: "INVERSIONES PEREZ",
+                image: ""
+            },
+            {
+                id: "sold-ip11pro-silver-256",
+                title: "IPHONE 11 PRO ✅ 256GB ✅ 100% 🔋 LIBERADO",
+                modelLabel: "iPhone 11 Pro",
+                colorName: "Plata",
+                capacity: "256GB",
+                battery: "100%",
+                cameras: 3,
+                gradientClass: "from-stone-200 via-neutral-300 to-zinc-400",
+                isLightBody: true,
+                stickerLabel: "INVERSIONES PEREZ",
+                image: ""
+            },
+            {
+                id: "sold-ip12-black-89",
+                title: "IPHONE 12 ✅ 64GB ✅ 89% 🔋 LIBERADO",
+                modelLabel: "iPhone 12",
+                colorName: "Negro",
+                capacity: "64GB",
+                battery: "89%",
+                cameras: 2,
+                gradientClass: "from-zinc-800 via-neutral-900 to-black",
+                isLightBody: false,
+                stickerLabel: "INVERSIONES PEREZ",
+                image: ""
             }
         ];
 
@@ -687,7 +788,7 @@
             }
         }
 
-        // Ilustración SVG limpia cuando product.image está vacío
+        // Ilustración SVG limpia cuando product.image está vacío o aún no carga
         function buildProductVisualHTML(product) {
             var textColor = product.isLightBody ? "text-neutral-800" : "text-white";
             var subTextColor = product.isLightBody ? "text-neutral-700" : "text-white/80";
@@ -707,7 +808,7 @@
                     '<span class="block text-[7px] font-extrabold text-amber-300 tracking-widest">iP Phone</span>' +
                     '<span class="block text-[8.5px] font-black text-white tracking-wide">INVERSIONES PEREZ</span>' +
                   '</div>'
-                : '<div class="px-3 py-1 rounded-lg bg-white/95 text-[#1d1d1f] text-[9px] font-extrabold tracking-wider shadow-2xs">' +
+                : '<div class="px-3 py-1 rounded-lg bg-white/95 text-[#1d1d1f] text-[9px] font-extrabold tracking-wider shadow-sm">' +
                     'iP Phone' +
                   '</div>';
 
@@ -744,7 +845,7 @@
 
             if (sectionContainer) {
                 sectionContainer.innerHTML = banksList.map(function(b) {
-                    return '<div class="rounded-3xl bg-[#f5f5f7] border border-neutral-200 p-5 sm:p-6 flex flex-col justify-between gap-4 shadow-2xs">' +
+                    return '<div class="rounded-3xl bg-[#f5f5f7] border border-neutral-200 p-5 sm:p-6 flex flex-col justify-between gap-4 shadow-sm">' +
                         '<div>' +
                             '<div class="flex items-center justify-between gap-2 mb-3">' +
                                 '<span class="px-3 py-1 rounded-full ' + b.badgeBg + ' text-xs font-extrabold tracking-wide">' + escapeHtml(b.data.bankName) + '</span>' +
@@ -836,11 +937,14 @@
                 );
 
                 var photoAreaHTML = hasPhotoFile
-                    ? '<img src="' + escapeHtml(product.image) + '" alt="' + escapeHtml(product.title) + '" class="w-full h-full object-cover object-center">'
+                    ? '<div class="relative w-full h-full">' +
+                        '<img src="' + escapeHtml(product.image) + '" alt="' + escapeHtml(product.title) + '" class="w-full h-full object-cover object-center" onerror="this.style.display=\'none\'; this.nextElementSibling.classList.remove(\'hidden\');">' +
+                        '<div class="hidden w-full h-full">' + buildProductVisualHTML(product) + '</div>' +
+                      '</div>'
                     : buildProductVisualHTML(product);
 
                 var extraBadgeHTML = product.extraBadge
-                    ? '<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-[11px] font-extrabold shadow-2xs">' +
+                    ? '<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-[11px] font-extrabold shadow-sm">' +
                         escapeHtml(product.extraBadge) +
                       '</span>'
                     : "";
@@ -852,10 +956,10 @@
                 var reportStatusText = hasReportFile ? "Ver captura →" : "Ver reporte →";
                 var reportStatusColor = hasReportFile ? "text-emerald-600" : "text-[#0071e3]";
 
-                return '<article class="bg-white rounded-3xl border border-neutral-200/90 shadow-2xs hover:shadow-md transition-all duration-300 flex flex-col overflow-hidden">' +
+                return '<article class="bg-white rounded-3xl border border-neutral-200/90 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col overflow-hidden">' +
                     '<div class="relative w-full h-64 bg-[#ebebef] overflow-hidden">' +
                         photoAreaHTML +
-                        '<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-[#1d1d1f]/90 text-white text-[11px] font-bold tracking-tight backdrop-blur-xs shadow-2xs">' +
+                        '<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-[#1d1d1f]/90 text-white text-[11px] font-bold tracking-tight backdrop-blur-xs shadow-sm">' +
                             escapeHtml(product.conditionBadge || product.category) +
                         '</span>' +
                     '</div>' +
@@ -898,7 +1002,7 @@
                                 '<button type="button" data-add-id="' + escapeHtml(product.id) + '" class="add-to-cart-btn w-full py-2.5 px-3 rounded-xl bg-[#1d1d1f] hover:bg-neutral-800 text-white text-xs font-bold flex items-center justify-center gap-1.5 transition-colors">' +
                                     '<span>Agregar al Carrito</span>' +
                                 '</button>' +
-                                '<a href="https://wa.me/' + WHATSAPP_NUMBER + '?text=' + directWhatsappText + '" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-3 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs font-extrabold flex items-center justify-center gap-1.5 shadow-2xs transition-colors">' +
+                                '<a href="https://wa.me/' + WHATSAPP_NUMBER + '?text=' + directWhatsappText + '" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-3 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs font-extrabold flex items-center justify-center gap-1.5 shadow-sm transition-colors">' +
                                     '<span>Comprar / Pedir por WhatsApp</span>' +
                                 '</a>' +
                             '</div>' +
@@ -914,6 +1018,80 @@
             document.querySelectorAll(".open-evidence-btn").forEach(function(btn) {
                 btn.addEventListener("click", function() { openReportViewer(btn.dataset.openViewer); });
             });
+        }
+
+        // Visual SVG limpio para tarjetas de Equipos Vendidos (2 o 3 cámaras)
+        function buildSoldVisualHTML(item) {
+            var textColor = item.isLightBody ? "text-neutral-800" : "text-white";
+            var subTextColor = item.isLightBody ? "text-neutral-700" : "text-white/80";
+            var borderBody = item.isLightBody ? "border-neutral-400/80" : "border-white/35";
+            var grad = item.gradientClass || "from-zinc-800 to-neutral-950";
+
+            var camModule = item.cameras === 2
+                ? '<div class="w-10 h-12 rounded-xl bg-black/35 border border-white/25 p-1.5 flex flex-col justify-between items-center">' +
+                    '<span class="w-3.5 h-3.5 rounded-full bg-neutral-950 border border-neutral-400"></span>' +
+                    '<span class="w-3.5 h-3.5 rounded-full bg-neutral-950 border border-neutral-400"></span>' +
+                  '</div>'
+                : '<div class="w-11 h-11 rounded-xl bg-black/35 border border-white/25 p-1.5 grid grid-cols-2 gap-1">' +
+                    '<span class="rounded-full bg-neutral-950 border border-neutral-400"></span>' +
+                    '<span class="rounded-full bg-amber-100 w-2 h-2 m-auto"></span>' +
+                    '<span class="rounded-full bg-neutral-950 border border-neutral-400"></span>' +
+                    '<span class="rounded-full bg-neutral-950 border border-neutral-400"></span>' +
+                  '</div>';
+
+            return '<div class="relative w-full h-full bg-gradient-to-b from-neutral-100 to-neutral-200/90 flex items-center justify-center p-3">' +
+                '<div class="w-28 h-48 rounded-[22px] bg-gradient-to-br ' + grad + ' border-2 ' + borderBody + ' shadow-md flex flex-col items-center justify-between p-2.5 ' + textColor + '">' +
+                    '<div class="self-start">' + camModule + '</div>' +
+                    '<div class="text-center">' +
+                        '<svg class="w-4 h-4 mx-auto mb-1 fill-current opacity-85" viewBox="0 0 384 512">' +
+                            '<path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/>' +
+                        '</svg>' +
+                        '<span class="block text-[9px] font-extrabold tracking-wide ' + subTextColor + '">' + escapeHtml(item.modelLabel) + '</span>' +
+                        '<span class="block text-[8px] font-semibold opacity-75">' + escapeHtml(item.colorName) + '</span>' +
+                    '</div>' +
+                    '<div class="px-2 py-0.5 rounded-lg bg-neutral-950/90 border border-amber-400/80 shadow-sm">' +
+                        '<span class="block text-[7.5px] font-black text-white tracking-wider">INVERSIONES PEREZ</span>' +
+                    '</div>' +
+                '</div>' +
+            '</div>';
+        }
+
+        // Renderizar tarjetas de Equipos Vendidos
+        function renderSoldProducts() {
+            var soldGrid = document.getElementById("soldProductsGrid");
+            if (!soldGrid) return;
+
+            soldGrid.innerHTML = SOLD_PRODUCTS.map(function(item) {
+                var hasPhotoFile = Boolean(item.image && item.image.trim() !== "");
+                var visualHTML = hasPhotoFile
+                    ? '<div class="relative w-full h-full">' +
+                        '<img src="' + escapeHtml(item.image) + '" alt="' + escapeHtml(item.title) + '" class="w-full h-full object-cover object-center" onerror="this.style.display=\'none\'; this.nextElementSibling.classList.remove(\'hidden\');">' +
+                        '<div class="hidden w-full h-full">' + buildSoldVisualHTML(item) + '</div>' +
+                      '</div>'
+                    : buildSoldVisualHTML(item);
+
+                return '<article class="bg-white rounded-3xl border border-neutral-200/90 shadow-sm overflow-hidden flex flex-col">' +
+                    '<div class="relative w-full h-56 bg-[#f2f2f5] overflow-hidden">' +
+                        visualHTML +
+                        '<span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 border border-neutral-200 text-[#1d1d1f] text-[10px] font-bold shadow-sm">' +
+                            escapeHtml(item.colorName) + ' • ' + escapeHtml(item.capacity) +
+                        '</span>' +
+                    '</div>' +
+                    '<div class="p-5 flex-1 flex flex-col items-center justify-between text-center gap-3.5">' +
+                        '<div>' +
+                            '<h3 class="text-sm sm:text-base font-extrabold text-[#1d1d1f] leading-snug tracking-tight">' +
+                                escapeHtml(item.title) +
+                            '</h3>' +
+                            '<p class="text-[11px] text-neutral-500 mt-1">' +
+                                'Verificado con 3uTools • Entregado a cliente' +
+                            '</p>' +
+                        '</div>' +
+                        '<span class="inline-flex items-center justify-center px-5 py-1.5 rounded-full bg-[#22c55e] text-white text-xs font-extrabold tracking-wider uppercase shadow-sm">' +
+                            'VENDIDO' +
+                        '</span>' +
+                    '</div>' +
+                '</article>';
+            }).join("");
         }
 
         // Visor en alta resolución (Reporte 3uTools)
@@ -1116,6 +1294,7 @@
         document.addEventListener("DOMContentLoaded", function() {
             renderBankAccountsUI();
             renderCatalog();
+            renderSoldProducts();
             renderSampleReport("ip15pro-blue");
             updateCartUI();
 
@@ -1129,7 +1308,7 @@
                     document.querySelectorAll(".filter-pill").forEach(function(p) {
                         p.className = "filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-neutral-200 text-[#1d1d1f] hover:bg-neutral-100 transition-all";
                     });
-                    pill.className = "filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-[#1d1d1f] text-white shadow-2xs transition-all";
+                    pill.className = "filter-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-[#1d1d1f] text-white shadow-sm transition-all";
                     renderCatalog();
                 });
             });
